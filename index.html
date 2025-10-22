@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>미수행자 조치 기록 · 대시보드</title>
+<style>
+:root { --bg:#0b0f16; --panel:#121826; --ink:#e6edf3; --muted:#9fb0c0; --accent:#3ea6ff; --danger:#ff5577; }
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,Apple SD Gothic Neo,Segoe UI,Roboto,Arial,"Noto Sans KR",sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tab{padding:10px 14px;border-radius:12px;background:#1b2433;cursor:pointer}
+.tab.active{background:var(--accent);color:#001a2d;font-weight:700}
+.panel{background:var(--panel);border:1px solid #1f2a3a;border-radius:16px;padding:16px}
+label{display:block;margin:10px 0 6px;color:var(--muted);font-size:14px}
+input,select,textarea,button{width:100%;padding:10px;border-radius:10px;border:1px solid #2a3a52;background:#0f1522;color:var(--ink)}
+textarea{min-height:96px}
+button.primary{background:var(--accent);color:#041322;font-weight:800;border:none}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.muted{color:var(--muted)}
+.flex{display:flex;gap:8px;align-items:center}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#253246;color:#9ecbff;font-size:12px}
+.badge.danger{background:#3a1620;color:#ff99aa}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:#0f1522;border:1px solid #1c2536;border-radius:14px;padding:12px}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi .card h2{margin:6px 0 2px;font-size:22px}
+.topbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.right{margin-left:auto}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid #1c2536;padding:8px;text-align:left;font-size:14px}
+.pop{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.5)}
+.pop .box{background:#0f1522;border:1px solid #1c2536;border-radius:16px;max-width:720px;width:92%;padding:16px}
+.center{text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="tabs">
+<div class="tab active" id="tab-input">조치 입력</div>
+<div class="tab" id="tab-admin">관리자 대시보드</div>
+<span class="right muted">오프라인 시 로컬 저장 → 재접속 시 자동 전송</span>
+</div>
+
+
+<!-- 입력 패널 -->
+<div class="panel" id="panel-input">
+<div class="row3">
+<div>
+<label>담임 (자동/선택)</label>
+<input id="teacher_name" placeholder="홍길동" />
+</div>
+<div>
+</html>
